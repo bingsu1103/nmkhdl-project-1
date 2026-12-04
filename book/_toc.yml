@@ -16,3 +16,9 @@ chapters:
       - file: milestone-2/statistics
       - file: milestone-2/performance
       - file: milestone-2/discussion
+  - file: milestone-3/index
+    sections:
+      - file: milestone-3/labeling-and-split
+      - file: milestone-3/model-evaluation
+      - file: milestone-3/limitations-and-predictions
+      - file: milestone-3/member-5-evaluation
